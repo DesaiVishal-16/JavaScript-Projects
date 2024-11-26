@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "build": "webpack --mode production",
-    "start": "webpack serve --mode development",
-    "dev": "tsc --watch"
+    "build": "node init && webpack --mode production",
+    "start": "node init && webpack serve --mode development",
+    "dev": "node init && tsc --watch"
   },
   "keywords": [],
   "author": "",
